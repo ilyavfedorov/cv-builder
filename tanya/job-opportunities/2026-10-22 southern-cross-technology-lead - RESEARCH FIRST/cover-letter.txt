@@ -1,0 +1,14 @@
+Dear Southern Cross hiring team,
+
+I am applying for the Technology Lead role, R3672. The opportunity to help a team deliver a health and wellbeing product, while building trust and capability, connects strongly with both my experience and the work I find most meaningful.
+
+I currently lead six engineers at Gentrack, partnering with stakeholders on quarterly planning, backlog shaping and prioritisation. My approach combines clear direction with understanding what people need to succeed. Through individual coaching, clear end-to-end expectations and sustained follow-up, I helped an engineer move from recurring story carryover to completing one or two stories within each sprint, with improvement sustained well beyond the initial follow-up period.
+
+Previously, I led five support analysts and developers and owned support and implementation delivery for a cloud ERP platform serving more than 75 New Zealand and Australian clients. This brought together customer discovery, solution design, integrations, data migration, training and go-live delivery. At Flintfox, I led a development and test pod, established engineering standards and delivered complex projects on schedule.
+
+I bring a strong technical foundation in enterprise software, SQL and C#/.NET, alongside experience modernising CI/CD practices. My team and I now use an agent harness to develop and test features, and I use AI in planning, backlog preparation and communication. I enjoy helping teams apply useful practices with clear ownership and room for individual judgement.
+
+Southern Cross's focus on improving health outcomes is especially appealing. Earlier in my career, I worked on healthcare-related software supporting blood and plasma analysis workflows. I would welcome the opportunity to bring my people leadership, customer focus and technical judgement to the squad as its product evolves.
+
+Kind regards,
+Tanya Poletaeva

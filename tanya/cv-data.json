@@ -5,7 +5,10 @@
     "email": "tt.korenev@gmail.com",
     "location": "Auckland, New Zealand",
     "immigrationStatus": "New Zealand citizen",
-    "pronouns": "She / Her"
+    "pronouns": "She / Her",
+    "legalFirstName": "Tatiana",
+    "legalLastName": "Korenevskaya",
+    "legalNameConfirmedDate": "2026-11-08"
   },
   "careerPreferences": {
     "salaryMinimumNzd": 160000,
@@ -373,12 +376,40 @@
       "sqlRecency": "Self-described as rusty; substantial historical hands-on experience",
       "sqlEvidence": "Developed pricing and accrual stored procedures with window functions, complex SELECTs, UPDATEs, data manipulation, CTEs and recursion",
       "boundaries": "Exact dates and employer attribution of newly supplied SQL specifics not reconfirmed; no universal mastery or new metric claimed"
+    },
+    "aiAdoptionLeadershipConfirmed20261108": {
+      "source": "Tanya direct statement 8 November 2026",
+      "teamPractice": "Led the team's adoption of the recent agentic harness / feature factory for feature development and testing.",
+      "boundaries": "No specific vendor/product name, adoption metrics or autonomous release ownership confirmed."
+    },
+    "deliveryMetricsConfirmed20261108": {
+      "source": "Tanya direct statement 8 November 2026",
+      "statement": "Used DORA and found it not fit for the team; instructed No to Devoli screening question about measurable improvement using DORA/cycle-time/flow metrics.",
+      "boundaries": "Do not claim no exposure to DORA; do not claim measurable metrics-driven improvement.",
+      "contextConfirmed20261113": {
+        "source": "Tanya direct statement13November2026",
+        "statement": "DORA metrics were unsuitable, as we were doing infrastructure pipelines in AWS, where we did not have almost any bugs, and release process - our team was doing the release process itself",
+        "confirmedFacts": [
+          "Work concerned AWS infrastructure pipelines",
+          "Tanya reports very few bugs",
+          "Team was responsible for the release process itself"
+        ],
+        "unresolved": [
+          "Whether building/enabling the release process or operating product releases is meant",
+          "Which DORA measures were actually collected and over what period",
+          "What alternative measures informed delivery decisions"
+        ],
+        "boundary": "Low bug counts do not establish low change-failure rate or universal DORA inapplicability. Do not invent substitute metrics or results."
+      }
     }
   },
   "applicationDefaults": {
     "confirmedDate": "2026-10-22",
     "previousXeroEmployment": false,
     "standardCreditAndCriminalCheckConsent": true,
-    "consentScope": "Standing consent to standard employer credit/criminal checks for job applications. Not a declaration about findings, and not approval of extra bundled commitments or final submission."
+    "consentScope": "Standing consent to standard employer credit/criminal checks for job applications. Not a declaration about findings, and not approval of extra bundled commitments or final submission.",
+    "driverLicenceConfirmed20261108": "Full NZ ordinary car licence (Class1); no licence number recorded",
+    "previousFonterraOrMainlandEmployment": false,
+    "previousVectorEmployment": false
   }
 }

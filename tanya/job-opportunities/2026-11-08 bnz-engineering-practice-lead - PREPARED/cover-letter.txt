@@ -1,0 +1,10 @@
+Dear hiring team,
+
+I am interested in the Engineering Practice Lead opportunity and its focus on helping engineers grow through practical standards, coaching and responsible AI-assisted engineering. I am Auckland-based and would like to be considered if the role can be performed from Auckland or remotely within New Zealand.
+
+At Flintfox I established coding guidelines, development standards, review practices and technical documentation. I now lead six engineers at Gentrack, where I have designed a C# capability-uplift programme and led CI/CD modernisation from Jenkins to AWS-based pipelines. My team and I use an agent harness to develop and test features, and I have designed an AI-assisted review-preparation workflow with constrained evidence retrieval and human review.
+
+I would welcome a conversation about applying this practical engineering and coaching experience to the Engineering Excellence team, subject to the location arrangement above.
+
+Kind regards,
+Tanya Poletaeva

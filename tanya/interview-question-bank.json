@@ -21,6 +21,19 @@
       "interviewerName": "Sam Williams",
       "interviewerRole": "CTO",
       "date": null
+    },
+    {
+      "id": "southern-cross-technology-lead-hr-2026-11",
+      "opportunity": "2026-10-22 southern-cross-technology-lead - RESEARCH FIRST",
+      "company": "Southern Cross Health Insurance",
+      "role": "Technology Lead",
+      "stage": "HR screening",
+      "interviewerName": null,
+      "interviewerRole": "HR/recruiter; identity not confirmed",
+      "date": "2026-11-10",
+      "dateEvidence": "Scheduled10November; Tanya supplied actual HR question recollections12November. Exact interview time not supplied.",
+      "source": "Tanya recollection,12November2026",
+      "coordinator": "Jen (HR), as named in subsequent invitation"
     }
   ],
   "questions": [
@@ -317,6 +330,242 @@
         "sustainable work",
         "hero culture",
         "achievable expectations"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-introduction",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "tell me about yourself?",
+      "wordingStatus": "verbatim as recalled",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "concise career narrative",
+        "relevant leadership scope"
+      ],
+      "evidenceReferences": [
+        "Current six-engineer leadership; enterprise ERP delivery; earlier healthcare software"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Currentrole/scope",
+          "One relevant leadership outcome",
+          "Why this health/wellbeing product"
+        ],
+        "claimBoundaries": [
+          "No new professional or clinical expertise claims"
+        ]
+      },
+      "tags": [
+        "introduction",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-product-partnership",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "How do you work together with Product Manager?",
+      "wordingStatus": "verbatim as recalled",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "Product/Engineering partnership",
+        "priorities and trade-offs"
+      ],
+      "evidenceReferences": [
+        "Tanya practice account10November: weekly backlog/review forum with architect, principal/lead engineers and Product Manager"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Shared outcome",
+          "Own contribution and decision boundaries",
+          "One quality/timeline trade-off and observable result"
+        ],
+        "claimBoundaries": [
+          "Do not claim direct leadership of Design/Insights or sole product ownership"
+        ]
+      },
+      "tags": [
+        "product-partnership",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-product-direction",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "Who defines direction of the product?",
+      "wordingStatus": "verbatim as recalled",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "product operating model",
+        "decision rights",
+        "ability to influence strategy"
+      ],
+      "evidenceReferences": [
+        "Current Product/senior engineering partnership; stakeholder planning and backlog shaping"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Describe actual current decision rights",
+          "Product/Engineering contribute different evidence and constraints",
+          "Connect strategic goals and customer evidence to an agreed roadmap"
+        ],
+        "claimBoundaries": [
+          "Do not invent who has final authority in Gentrack or Southern Cross; clarify actual scope"
+        ]
+      },
+      "tags": [
+        "product-direction",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-underperformance-diagnosis",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "If you were to come to the environment, where you need to find the reason for underperforming and improve it - where would you start?",
+      "wordingStatus": "verbatim as recalled",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "diagnosis before intervention",
+        "systems thinking",
+        "accountability"
+      ],
+      "evidenceReferences": [
+        "Sustained story-carryover coaching; support communication coaching; cross-functional definition-of-done alignment"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Clarify what underperformance means and desired outcome",
+          "Listen to team/Product/stakeholders and inspect work",
+          "Separate capacity/clarity/dependencies/skills/process causes",
+          "Choose one bounded change and agree how to assess it"
+        ],
+        "claimBoundaries": [
+          "Question may refer to team/system or individual; clarify scope. Proposed approach is not a claim of having led a whole-org turnaround"
+        ]
+      },
+      "tags": [
+        "underperformance-diagnosis",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-delivery-metrics",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "What metrics have you used, and will use?",
+      "wordingStatus": "verbatim as recalled",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "measurement judgement",
+        "evidence-led improvement",
+        "outcomes over activity"
+      ],
+      "evidenceReferences": [
+        "Tanya8November: tried DORA, found not fit for her team; No measurable DORA/flow improvement claimed",
+        "Sprint story completion moved to1-2within sprint for one coached engineer",
+        "AI performance-review preparation reduced from at least one working week to one day; separate workflow outcome"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Past: actual observations/measures and decisions",
+          "DORA: explain specific context and limitations if known",
+          "Future: choose small measures tied to the actual problem, baseline and experiment",
+          "Pair delivery/service data with quality, customer outcomes and team context"
+        ],
+        "claimBoundaries": [
+          "Do not invent metric dashboards, baselines or measured DORA gains; harness-adoption gains unmeasured"
+        ],
+        "technicalClarification": "DORA change fail rate concerns deployments requiring intervention, not general bug counts. Explain context-specific signal/decision limitations; do not assert DORA cannot apply to infrastructure. Reference https://dora.dev/guides/dora-metrics/"
+      },
+      "tags": [
+        "delivery-metrics",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ],
+      "additionalDetailConfirmed20261113": "Tanya explains her DORA-fit concern by AWS infrastructure-pipeline work with very few bugs and responsibility for the release process itself. Exact collection, release scope and alternative measures remain to clarify. Supplied during preparation, not a recollection of the actual HR answer."
+    },
+    {
+      "id": "southern-cross-hr-coaching-examples",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "Specific examples of coaching",
+      "wordingStatus": "topic recalled; exact question wording not supplied",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "people development",
+        "feedback and follow-through"
+      ],
+      "evidenceReferences": [
+        "Junior support communication coaching: acknowledge request, set update expectation, follow up; UK team praised team responsiveness",
+        "Separate story-carryover coaching with sustained1-2stories per sprint"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Observed behaviour and impact",
+          "Personal coaching action",
+          "Observed behaviour change",
+          "Attribute UK feedback to team, not exclusively this engineer"
+        ],
+        "claimBoundaries": [
+          "Do not imply promotion completed; no invented response-time metric"
+        ]
+      },
+      "tags": [
+        "coaching-examples",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
+      ]
+    },
+    {
+      "id": "southern-cross-hr-conflicting-requirements",
+      "interviewId": "southern-cross-technology-lead-hr-2026-11",
+      "questionOriginal": "Specific examples of balancing conflicting requirements",
+      "wordingStatus": "topic recalled; exact question wording not supplied",
+      "answerGiven": null,
+      "answerCompleteness": "Actual HR answer not supplied. Practice responses from10November are separate preparation evidence, not the answer delivered in the interview.",
+      "sourceReportedDate": "2026-11-12",
+      "likelyIntent": [
+        "stakeholder influence",
+        "quality/time trade-offs"
+      ],
+      "evidenceReferences": [
+        "Tanya10November practice account: architecture expectations vs product timelines, weekly shared forum, demonstrable definition of done, short extension and targeted rework"
+      ],
+      "coaching": {
+        "efficientOutline": [
+          "Business outcome and conflict",
+          "Convened decision makers",
+          "Agreed milestones and explicit quality criteria",
+          "Delivered to agreed criteria; architect satisfied"
+        ],
+        "claimBoundaries": [
+          "Exact extension1or2weeks uncertain; no performance/customer metric established"
+        ]
+      },
+      "tags": [
+        "conflicting-requirements",
+        "Southern Cross",
+        "Technology Lead",
+        "HR screening"
       ]
     }
   ],

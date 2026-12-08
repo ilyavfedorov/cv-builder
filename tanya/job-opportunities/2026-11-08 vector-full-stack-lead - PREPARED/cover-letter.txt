@@ -1,0 +1,10 @@
+Dear hiring team,
+
+Vector’s focus on developing engineers while improving the applications and integrations that support Auckland is appealing to me.
+
+I currently lead six engineers at Gentrack, with responsibility for coaching, capability development, planning and delivery alignment. My background combines C#/.NET, SQL and integrations with customer-facing ERP solution delivery for a platform serving 75+ clients in New Zealand and Australia. At Flintfox I established coding guidelines and review practices, and in my current role I have led CI/CD modernisation.
+
+I would bring practical technical judgement, a collaborative approach and a strong commitment to helping engineers grow while delivering useful improvements.
+
+Kind regards,
+Tanya Poletaeva

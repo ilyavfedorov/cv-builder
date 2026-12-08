@@ -14,6 +14,7 @@ Identify the candidate and exact opportunity folder. If either is genuinely ambi
 Read:
 
 - the candidate's authoritative `cv-data.json` and any career goals, search profile, hard gates or positioning briefs;
+- the candidate's `interview-question-bank.json` when it exists;
 - the opportunity's job description, analysis and existing application materials;
 - `frameworks/interview-and-company-assessment.md` from the project root.
 
@@ -64,6 +65,16 @@ At the end, summarise strengths, recurring weaknesses and the few answers worth 
 ## Debrief
 
 Use the candidate's completed `interview/debrief.md`, plus any direct notes they provide. Do not treat blank template prompts as evidence.
+
+When the candidate supplies questions they were asked, preserve the original wording and append them to the candidate's `interview-question-bank.json`. Create the file from [the question-bank template](assets/interview-question-bank-template.json) when needed. Link each question to its opportunity and interview event. Record the answer actually given separately from later coaching; never rewrite the historical answer as though it was delivered in the interview. Deduplicate only genuinely equivalent questions and retain every distinct source occurrence.
+
+For each question being coached, record:
+
+- the likely capability or concern being tested;
+- the strongest verified evidence references;
+- an efficient answer outline in the candidate's voice;
+- material claim boundaries or missing evidence;
+- useful follow-up preparation tags.
 
 Create or update `<opportunity>/interview/company-assessment.md` with:
 

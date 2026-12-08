@@ -50,3 +50,17 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+# macOS
+.DS_Store
+
+# Local temporary build/output folders
+tmp/
+output/
+.skill-build/
+
+# Private local candidate profiles (never commit personal PII/declarations)
+*.local.json
+*.local.md
+*.local.yaml
+*.local.yml

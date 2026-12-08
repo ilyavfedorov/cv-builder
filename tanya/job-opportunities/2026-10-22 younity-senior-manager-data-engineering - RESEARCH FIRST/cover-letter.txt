@@ -1,0 +1,12 @@
+Dear Caitlin and Kelly,
+
+I am applying for the Senior Manager - Data Engineering opportunity. The combination of people development, enterprise data and platform modernisation is particularly appealing to me.
+
+I currently lead six engineers at Gentrack, with responsibility for coaching, capability development, planning and delivery alignment. Previously, I led support analysts and developers and owned support and implementation delivery for a cloud ERP platform serving more than 75 New Zealand and Australian clients. My technical background includes SQL/T-SQL, data modelling, query performance, data integrity, reporting, integrations and data migration.
+
+I bring practical experience improving engineering standards and delivery practices, including CI/CD modernisation and using an agent harness with my team for feature development and testing. My coaching approach combines understanding barriers with clear expectations and follow-through; one engineer moved from recurring story carryover to completing one or two stories within each sprint, with sustained improvement.
+
+My background is in enterprise software and SQL rather than specialist delivery of Snowflake, Databricks, dbt or Fivetran platforms. I would welcome a discussion about how my people leadership and enterprise-data experience could complement the team's platform expertise, and about related leadership opportunities where this combination would add value.
+
+Kind regards,
+Tanya Poletaeva

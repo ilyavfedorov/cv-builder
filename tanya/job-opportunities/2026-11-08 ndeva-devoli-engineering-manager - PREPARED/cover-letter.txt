@@ -1,0 +1,10 @@
+Dear hiring team,
+
+Devoli’s combination of people development, delivery ownership and practical agentic engineering is a strong connection with my current work.
+
+At Gentrack I lead six engineers, partner on quarterly planning and backlog priorities, and have led CI/CD modernisation from Jenkins to AWS-based pipelines. My team and I use an agent harness to develop and test features. I also designed an AI-assisted review-preparation workflow that reduced preparation from at least one working week to one day, with my review of every final output.
+
+I would welcome the opportunity to help the team strengthen ownership, make delivery trade-offs clear and develop engineering capability as the platform evolves.
+
+Kind regards,
+Tanya Poletaeva

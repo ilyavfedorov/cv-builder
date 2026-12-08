@@ -1,0 +1,14 @@
+Dear Chubb Life hiring team,
+
+I am applying for the AI and Automation Lead role. The focus on finding where work gets stuck, choosing practical solutions and demonstrating value strongly matches how I approach improvement. I bring enterprise delivery, process analysis and integration experience alongside hands-on application of AI in my current work.
+
+At Gentrack, I designed an AI-assisted performance-review workflow using Amazon Quick and constrained Jira evidence retrieval for six team members. It reduced preparation from at least one working week to one day. I personally reviewed and enriched every final review, keeping judgement and accountability with me. My team and I also use an agent harness to develop and test features, and I use AI for planning, presentations, backlogs, roadmaps and legacy-system analysis.
+
+Previously, I owned support and implementation delivery for a cloud ERP platform serving more than 75 New Zealand and Australian clients. That involved customer discovery, workflow analysis, solution design, integrations, reporting, data migration, training and go-live delivery. I improved consistency through reusable implementation practices and documentation, and supported integrations with EFTPOS NZ, Courier Post, NZ Post and Xero.
+
+My technical foundation includes SQL/T-SQL, C#/.NET and enterprise integrations. I currently lead six engineers, partner with stakeholders on priorities and delivery, and have led CI/CD modernisation. I enjoy understanding the underlying problem before choosing a tool, and explaining technical decisions in terms of the work and outcomes they enable.
+
+I would welcome the opportunity to discuss how my practical AI workflow experience and enterprise process-improvement background could contribute to Chubb Life's developing AI and automation practice.
+
+Kind regards,
+Tanya Poletaeva

@@ -1,0 +1,14 @@
+Dear Anita and the Hato Hone St John hiring team,
+
+I am applying for the Solution Architect - Clinical role. I am motivated by the opportunity to improve clinical experiences for patients and the people caring for them. Serving people and making their lives practically better is central to the work I want to do, and Hato Hone St John's purpose gives this opportunity particular meaning for me.
+
+My background spans 20 years in enterprise software, solution design, implementation and technical leadership. At First Software, I owned support and implementation delivery for a cloud ERP platform serving more than 75 New Zealand and Australian clients. I worked across discovery, workflow analysis, solution design, configuration, customisation, integrations, reporting, data migration, training and go-live delivery. This required understanding how people actually work and translating their needs into solutions that could be implemented and supported.
+
+At Flintfox, I turned complex customer scenarios into technical designs and implementation plans, established engineering standards and led a development and test pod delivering substantial projects on schedule. My technical foundation includes SQL/T-SQL, data modelling, C#/.NET and integrations. I currently lead six engineers at Gentrack, partner with stakeholders on planning and priorities, and have led CI/CD modernisation and AI-assisted analysis of legacy systems. My team and I also use an agent harness to develop and test features.
+
+Earlier in my career, my Bio-Rad-related software work supported blood and plasma analysis workflows. That experience contributes to my strong interest in returning to healthcare technology. I would bring enterprise systems and data experience, structured problem solving and a people-centred approach to working with clinical and technical stakeholders.
+
+I would welcome the opportunity to discuss how my solution-design and delivery experience could support integrated digital services and better experiences for patients and clinicians at Hato Hone St John.
+
+Kind regards,
+Tanya Poletaeva
