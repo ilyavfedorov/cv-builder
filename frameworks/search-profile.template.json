@@ -1,0 +1,115 @@
+{
+  "candidate": "Full Name",
+  "marketDate": "YYYY-MM-DD",
+  "gmailAlerts": {
+    "enabled": true,
+    "account": "candidate@example.com",
+    "label": "job-alerts",
+    "labelDisplayName": "Job Alerts",
+    "lookbackDays": 2,
+    "sourcesOnly": true,
+    "ignoreSenders": [
+      "messages-noreply@linkedin.com",
+      "notifications-noreply@linkedin.com",
+      "invitations@linkedin.com"
+    ]
+  },
+  "availability": {
+    "currentRoleEndDate": "",
+    "availableFrom": "",
+    "noticePeriodFormDefault": "4 weeks",
+    "noticeSummary": ""
+  },
+  "hardFilters": {
+    "minimumSalaryNzd": 120000,
+    "preferredSalaryNzd": 140000,
+    "maximumOfficeDays": 3,
+    "allowedOfficeAreas": [
+      "Auckland"
+    ],
+    "allowedRemoteMarkets": [
+      "New Zealand"
+    ],
+    "employmentTypes": [
+      "permanent",
+      "contract",
+      "fixed-term",
+      "part-time",
+      "temp"
+    ],
+    "preferredEmploymentTypes": [
+      "permanent",
+      "contract"
+    ],
+    "partTimeDaysPerWeek": [],
+    "salaryRangeContextNzd": [
+      120000,
+      160000
+    ]
+  },
+  "roleTracks": {
+    "primary": {
+      "label": "Primary Role Family",
+      "titleKeywords": [],
+      "contractHourlyMinNzd": 100,
+      "contractHourlyPreferredNzd": 120,
+      "contractDailyMinNzd": 800,
+      "contractDailyPreferredNzd": 960,
+      "permanentMinNzd": 120000,
+      "permanentPreferredNzd": 140000
+    }
+  },
+  "weights": {
+    "skillsFit": 28,
+    "calmWorkFit": 28,
+    "compensationFit": 18,
+    "employmentTypeFit": 10,
+    "locationFit": 8,
+    "energyFit": 8
+  },
+  "employmentTypeScores": {
+    "contract_part_time": 8.0,
+    "part_time": 8.0,
+    "contract": 8.0,
+    "temp": 7.0,
+    "fixed_term": 7.0,
+    "permanent_flexible": 8.0,
+    "permanent": 8.0,
+    "unknown": 5.0
+  },
+  "cvGenerationThreshold": 70.0,
+  "coverLetterPolicy": "only_when_form_requests",
+  "calmPositiveSignals": [
+    "clear ownership",
+    "mature platform",
+    "small team",
+    "stable organisation",
+    "flexible hours",
+    "work-life balance",
+    "autonomy",
+    "focused",
+    "well-defined",
+    "no on-call"
+  ],
+  "calmRiskSignals": [
+    "on-call",
+    "incident response",
+    "high-growth",
+    "fast-paced",
+    "wear many hats",
+    "competing priorities",
+    "customer escalations",
+    "24/7",
+    "startup"
+  ],
+  "targetRoleFamilies": [],
+  "excludeByDefault": [],
+  "excludedEmployers": [],
+  "careerFocus": {
+    "confirmedDate": "YYYY-MM-DD",
+    "missionEvidenceRequired": false,
+    "bonusSectors": [],
+    "missionBonusPoints": 5.0,
+    "skillsBoundary": ""
+  }
+}
