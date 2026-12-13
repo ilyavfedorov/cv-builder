@@ -67,3 +67,28 @@ Lead with complex SQL/T-SQL, pricing/accrual stored procedures, window functions
 ## Technical leadership for research data systems
 
 Lead with current six-engineer leadership, standards, CI/CD, coaching and enterprise SQL/data. Do not imply previous management of scientists, specialist data-platform teams or research programmes.
+
+## Senior C# / .NET Developer
+
+**Promise:** Tanya brings 20 years of enterprise software delivery, hands-on C#/.NET and SQL development, legacy-system modernisation, and pragmatic engineering standards.
+
+Lead with:
+- Hands-on C#, ASP.NET, .NET enterprise software, APIs, JSON and systems integrations (First Software, RAA Spectekhnika / Bio-Rad-related work, and C# capability uplift at Gentrack).
+- Complex business-rule modelling, debugging, root-cause analysis and legacy-system analysis/modernisation.
+- CI/CD modernisation (Jenkins to AWS CodeBuild), code review, engineering standards and AI-assisted development/testing workflows.
+- Ability to work independently in small teams, clarify requirements with stakeholders and ship maintainable solutions quickly on contract or part-time engagements.
+
+Best-fit titles: Senior C# Developer, Senior .NET Developer, Backend Engineer (.NET/SQL), Contract .NET Developer.
+
+## SQL Developer / Data & Analytics
+
+**Promise:** Tanya solves complex relational data, query-performance, migration and reporting challenges grounded in deep T-SQL/SQL experience and enterprise ERP domain understanding.
+
+Lead with:
+- Complex SQL and T-SQL development: pricing and accrual stored procedures, window functions, CTEs, recursion, complex data manipulation, data modelling and query performance tuning (9+ years at Flintfox plus reporting/migrations at First Software).
+- Data migrations, reconciliation, SSRS reporting and system integrations across 75+ NZ/AU enterprise clients.
+- Translating ambiguous business and operational questions into clear, accurate data outputs and documentation.
+- Claim boundaries: preserve exact historical dates; be transparent that SQL is historically deep rather than daily in the most recent role, and do not claim Python/pandas or Snowflake/dbt proficiency.
+
+Best-fit titles: SQL Developer, Database Developer, Senior Data Analyst (SQL), Data Migration / Integration Specialist, BI / Reporting Developer.
+

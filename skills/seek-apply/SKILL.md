@@ -1,31 +1,23 @@
 ---
 name: seek-apply
-description: Review saved SEEK jobs and prepare or complete SEEK and SEEK-linked employer applications using verified candidate evidence and vacancy-specific documents. Use when asked to assess saved SEEK roles, continue an application, apply through SEEK, or verify its status.
+description: Review saved SEEK jobs and prepare or complete SEEK and SEEK-linked employer applications using verified cv-data.json and gitignored application-profile.local.json. Delegates core minimal-question form filling and final-Submit handoff to the job-apply workflow. Use when asked to assess saved SEEK roles, continue a SEEK application, apply through SEEK, or verify its status.
 ---
 
 # SEEK Apply
 
-Handle a SEEK application from vacancy review through a verified outcome while preserving the distinction between a draft, a SEEK status, and an employer-confirmed submission.
+Handle a SEEK or SEEK-redirected employer application end to end while preserving the distinction between a draft, a SEEK "applied / visited employer site" marker, and an actual employer-confirmed submission.
 
-## Candidate context
+## Shared minimal-question workflow
 
-Identify the candidate folder and its authoritative structured CV data before drafting answers. Use the exact vacancy folder for its analysis, tailored CV, cover letter, source URL, and status. If the project contains multiple candidate folders and the intended candidate is unclear, ask which one to use.
+Follow `skills/job-apply/SKILL.md` for loading `<person>/cv-data.json` and `<person>/application-profile.local.json`, auto-filling all standing identity/eligibility/compensation/declaration defaults, drafting cover letters only when requested, staging uploads into `<Artifact Directory Path>/browser_sandbox/uploads/`, and **stopping on the final Review/Submit screen** for the candidate to verify and click **Submit**.
 
-Treat the live advert and form as authoritative for application requirements. Match application materials by employer, title, and canonical job URL; similar titles are insufficient.
+## SEEK-specific checks
 
-## Workflow
-
-1. Read the complete vacancy, including employer questions and linked descriptions. Record material requirements or closing dates in the opportunity folder when useful.
-2. Follow the Apply flow, including an external employer redirect. A SEEK “applied” or “visited employer site” marker does not prove the employer received an application.
-3. Inspect the full form before entering data. Identify required documents, declarations, eligibility, notice period, compensation, optional questions, and the final submission control.
-4. Use only verified candidate evidence. Select the vacancy’s exact tailored CV and create a truthful, role-specific cover letter when it is required or materially helpful. Keep gaps, scores, and verification questions out of candidate-facing documents.
-5. Ask for facts that authoritative project data cannot establish. Do not infer compensation expectations, notice period, relocation, licences, declarations, or demographic answers.
-6. Before sharing private contact data or uploading files, obtain any confirmation required at action time and name the destination and data or files involved.
-7. Populate verified answers. Leave optional demographic questions, talent-pool consent, profile-promotion options, and similar marketing choices blank unless the candidate chooses them.
-8. Check any SEEK profile information bundled with the application against the authoritative CV. Correct or escalate material conflicts before submission; do not silently publish conflicting history.
-9. Stop at the final submission control until the candidate explicitly authorises that prepared application. Do not solve CAPTCHAs.
-10. After submission, verify an employer confirmation page, receipt, or application reference. Record the vacancy as draft, ready for review, submitted, failed, or withdrawn.
-
-## Completion report
-
-State the vacancy, documents and material answers used; whether the employer confirmed receipt; and any decision or verification still required.
+1. **External redirects:** Many SEEK listings redirect to an employer ATS (Workday, SnapHire, SuccessFactors, PrevueAPSPro, Lever, etc.). Follow the redirect completely—a SEEK "visited employer site" marker does not mean an application was submitted.
+2. **Saved CV slot limit & stale attachments:** SEEK caps saved CVs (typically 10) and often auto-selects the most recently uploaded CV from a prior role. Always replace the pre-selected CV with the exact tailored PDF for this vacancy and verify the visible filename before stopping at Submit. If the 10-CV limit is hit:
+   - Check `formPolicies.autoDeleteOldestSeekResumeWhenFull` in `<person>/application-profile.local.json`.
+   - When `true`, verify a local copy exists in `<person>/job-opportunities/`, delete the oldest non-default saved SEEK CV automatically (reporting which one was removed), and proceed with upload.
+   - Otherwise, pause and ask the candidate which saved CV to delete.
+3. **SEEK profile consistency:** Check any SEEK profile summary/history bundled alongside the application against `<person>/cv-data.json`. Flag material conflicts (such as outdated end dates or mismatched titles) rather than silently publishing conflicting history.
+4. **Employer screening questions:** Answer SEEK Quick Apply screening questions truthfully from `cv-data.json` and `application-profile.local.json`. Only pause to ask the candidate if a question falls outside verified evidence or standing declarations.
+5. **Post-submission ledger:** After the candidate clicks Submit and confirms receipt, log the application in `<person>/career-framework/application-ledger.csv` (and clear any entry in `application-pending.csv`).

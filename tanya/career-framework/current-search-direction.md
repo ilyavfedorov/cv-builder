@@ -1,13 +1,20 @@
 # Current search direction
 
-Confirmed 28 October 2026. Supersedes older conflicting role-family and absolute salary-floor guidance.
+Confirmed 13 December 2026. Supersedes the 28 October 2026 cancer/healthcare-only restriction.
 
-Primary: SQL/database development, SQL-focused data engineering, integrations, healthcare/research data platforms and relevant technical leadership in cancer research, general healthcare, health insurance, or neurodivergence research. These are accepted primary targets. Verify an actual role/employer connection to one of these sectors; no oncology connection is required for general healthcare or health insurance. Neurodivergence research is an interest, not a claim of research expertise. Other unrelated sectors remain separate leads.
-
-For verified cancer-research roles, lower pay than NZ$160,000 is open to individual review. No new numeric minimum is agreed. Preserve salary evidence; do not enter an invented salary. For general healthcare, health insurance, neurodivergence research and other bridge roles retain the existing NZ$160,000 salary context until an individual exception is agreed. Location, maximum three office days and healthy-work requirements remain unchanged.
-
-SQL is rusty but historically includes pricing/accrual stored procedures, window functions, CTEs, recursion and complex manipulation. No Python/pandas experience. Crash course requested but not begun. Data science/bioinformatics remain assessed development paths.
-
-Use application-ledger.csv for reconciled outcomes and application-pending.csv for unfinished forms. Kernel rejection is confirmed, with executive-communication experience as reported reason. Two documented interviews are stages at one employer. No-response is not rejection.
-
-Local search-runner changes are not deployed to GitHub Actions until committed and pushed. No schedule or mail recipient changed. Do not trigger mail or contact recruiters merely because this plan exists.
+- **Transition & availability:** Accepted redundancy from Gentrack (last day 15 December 2026). Taking a break and available to start new work from **March 2027**.
+- **Target role families:**
+  1. **C# / .NET Developer** (Senior / Lead)
+  2. **SQL / Database Developer**
+  3. **Data & Analytics** (SQL-focused Data Analyst, Analytics Engineer, Data Integration, BI/Reporting)
+  4. **Team Lead / Technical Lead / Engineering Manager**
+- **Work pattern & employment type preference:** **Contract, temp, and part-time (3–4 days/week)** are preferred over full-time permanent, while remaining open to suitable permanent or fixed-term roles.
+- **Role-tiered rate & salary targets (NZD):**
+  - *Team Lead / Engineering Manager:* Contract NZ\$120/hr floor / NZ\$130–\$140/hr preferred (excl. GST); Permanent FTE NZ\$160k floor / NZ\$175k–\$185k preferred.
+  - *Senior C# / SQL / Data & Analytics IC:* Contract NZ\$105–\$110/hr floor / NZ\$120–\$125/hr preferred (excl. GST); Permanent FTE NZ\$140k–\$145k floor / NZ\$155k–\$165k preferred.
+  - *Part-time salaried roles:* Pro-rated for 0.6–0.8 FTE (3–4 days/week).
+- **Location & office limits:** Remote New Zealand / Australia, or Auckland hybrid with **maximum 3 office days/week** (North Shore or Auckland CBD).
+- **Sector & mission policy:** Broadened across industries. **Healthcare, health insurance, cancer research, and neurodivergence research** are treated as a **positive bonus**, not a hard gate.
+- **Calm work & exclusions:** Calm work (clear ownership, feasible workload, limited interruptions/meetings, protected focus) remains a high-priority scoring factor. No hard role-type exclusions by default; risk signals are scored transparently and surfaced for review. **Excluded employers:** Datacom.
+- **Job sources & workflow:** Daily pull from Gmail (`tt.korenev@gmail.com`, label `Job Alerts`) → deduplicate & score → prepare tailored 2-page CV PDF for qualifying roles (cover letters drafted only during Apply if requested by the form) → present interactive checkbox review → apply to user-confirmed roles using `tanya/application-profile.local.json` and pause on the final Submit screen for Tanya to check and click Submit.
+- **Skills boundaries:** Preserve verified facts only. Historical SQL (T-SQL, stored procedures, window functions, CTEs, recursion) and C#/.NET are verified; no Python/pandas or Snowflake/dbt mastery claimed.

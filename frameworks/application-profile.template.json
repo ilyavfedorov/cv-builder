@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "lastConfirmedDate": "YYYY-MM-DD",
+  "_comment": "Copy to <person>/application-profile.local.json (gitignored). Never commit real personal PII or declarations to git.",
+  "identity": {
+    "preferredFullName": "",
+    "preferredFirstName": "",
+    "preferredLastName": "",
+    "legalFirstName": "",
+    "legalLastName": "",
+    "pronouns": "",
+    "email": "",
+    "phone": "",
+    "phoneCompact": "",
+    "linkedinUrl": "",
+    "githubOrPortfolioUrl": ""
+  },
+  "address": {
+    "street": "",
+    "suburb": "",
+    "city": "",
+    "region": "",
+    "postcode": "",
+    "country": "New Zealand",
+    "volunteerOptionalStreetAddress": false
+  },
+  "eligibility": {
+    "workRights": "",
+    "nzOrAustralianCitizenOrResident": null,
+    "requiresSponsorship": null,
+    "driverLicence": "",
+    "hasFullNzDriverLicence": null
+  },
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": ""
+    }
+  ],
+  "availabilityAndLeaving": {
+    "currentOrLastEmployer": "",
+    "lastEmployerEndDate": "",
+    "availableFrom": "",
+    "noticePeriodAnswer": "",
+    "reasonForLeavingLastRole": "",
+    "preferredWorkPattern": "",
+    "officeAttendanceLimit": "",
+    "willingToRelocate": false
+  },
+  "compensationDefaultsNzd": {
+    "default": {
+      "contractHourly": "",
+      "contractHourlyNumericDefault": null,
+      "contractDaily": "",
+      "permanentAnnual": "",
+      "permanentNumericDefault": null
+    }
+  },
+  "standingDeclarations": {
+    "criminalConvictionsOutsideCleanSlate": null,
+    "pendingCriminalProceedings": null,
+    "courtConvictedDrivingOffences": null,
+    "everBankruptOrDishonestyConviction": null,
+    "healthConditionAffectingCoreDuties": null,
+    "consentStandardCreditAndCriminalChecks": null,
+    "consentAmlCftWatchlistChecks": null,
+    "conflictOfInterestOrRelativesAtEmployer": null,
+    "previouslyEmployedAtEmployers": [],
+    "defaultPreviouslyEmployedElsewhere": false
+  },
+  "formPolicies": {
+    "optionalDiversityAndDemographics": "leave_blank_or_prefer_not_to_say",
+    "marketingAndTalentPoolOptIn": false,
+    "smsOrWhatsappAlertsOptIn": false,
+    "referencesText": "Available on request",
+    "coverLetterPolicy": "only_when_form_requests",
+    "autoDeleteOldestSeekResumeWhenFull": false,
+    "autoDeleteSeekResumeRequiresLocalBackup": true,
+    "alwaysStopBeforeFinalSubmit": true,
+    "neverBypassCaptcha": true
+  }
+}

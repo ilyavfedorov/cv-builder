@@ -1,22 +1,17 @@
-# Scheduled task: Tanya job-market refresh
+# Daily automation: Tanya Gmail Job Alerts refresh
 
-**Schedule:** `RRULE:FREQ=WEEKLY;BYDAY=MO,TH;BYHOUR=9;BYMINUTE=0`
-**Timezone:** `Pacific/Auckland`
-**Destination:** This existing career-search chat
-**Project mode:** Local project `C:\Source\cv-builder`
+**Schedule:** Daily (recommended 9:00 AM `Pacific/Auckland`, configured via Antigravity `/automation`)
+**Project:** Local project `C:\Source\cv-builder`
+**Candidate folder:** `tanya`
+**Gmail source:** `tt.korenev@gmail.com` → label `Job Alerts` (`label:job-alerts`)
 
 ## Prompt
 
-Run Tanya Poletaeva's job-market refresh using the local project at `C:\Source\cv-builder`.
+Run the `job-market-refresh` skill for `tanya` in `C:\Source\cv-builder`:
 
-1. Read `tanya/search-profile.json`, `tanya/cv-data.json`, `tanya/job-feed/current-jobs.csv`, `tanya/job-feed/scored-jobs.csv`, `tanya/career-framework/application-decision-gate.md`, `tanya/career-framework/calm-work-screen.md`, `tanya/career-framework/positioning-briefs.md`, `tanya/career-framework/tailored-cv-policy.md`, and `tanya/job-opportunities/generation-log.csv` before searching.
-2. Search current public vacancies posted since the previous scheduled run. Search every board in `requiredJobBoards` separately on every run, including SEEK New Zealand (`nz.seek.com`), SEEK Australia (`seek.com.au`), Trade Me Jobs (`trademe.co.nz`, Jobs section), Blackbird Jobs (`jobs.blackbird.vc`), Icehouse Ventures Jobs (`jobs.icehouseventures.co.nz`), and GD1 Careers (`careers.gd1.vc`). Use domain-targeted web searches across the target role families; searching one SEEK market or venture portfolio does not cover another. If direct access is unavailable, search publicly indexed listings and verify details against employer career pages where possible. Never invent vacancies to fill a source gap. Also search employer career pages, LinkedIn, and reputable NZ recruiters. Roles must explicitly support Auckland hybrid, North Shore, remote New Zealand, or NZ-based work for Australian organisations; Australia-only remote roles do not qualify. Deduplicate vacancies found on multiple boards.
-3. Search targetRoleFamilies and priorityEmployerSources from the current profile. Verify mission_connection and source-backed mission_evidence. Use current-search-direction.md; General healthcare and health insurance are accepted targets without oncology linkage; include neurodivergence research and its supporting data/software infrastructure. Python/pandas are not established skills.
-4. Apply hard gates: verified cancer-research roles have case-by-case pay flexibility with no numeric lower floor; other accepted sectors retain the general salary floor pending individual agreement; unrelated bridge leads stay separate; Auckland office attendance must be no more than three days; exclude routine on-call, escalation-led support, presales-heavy consulting, broad programme management, and high-ambiguity startup generalist roles unless evidence strongly contradicts the risk.
-5. Treat calm work as a first-class requirement: clear ownership, feasible workload, limited interruptions and meetings, protected focus, low concurrent work in progress, and no routine after-hours responsibility.
-6. Deduplicate by company, title, location, and canonical URL. Do not re-add expired, rejected, or already-screened roles unless the description or compensation materially changed.
-7. Add genuinely new candidates to `tanya/job-feed/current-jobs.csv`, preserving source wording for calm evidence and risks. Do not invent salary, work mode, or stress evidence; leave unknown fields blank and make them verification gates.
-8. Run `python scripts/job_feed.py --profile tanya/search-profile.json --input tanya/job-feed/current-jobs.csv --output tanya/job-feed/scored-jobs.csv`.
-9. For every newly discovered role scoring at least 70.0/100 without a failed compensation or location gate, follow `tanya/career-framework/tailored-cv-policy.md`. Create a dated opportunity folder under `tanya/job-opportunities`, preserve the job description and URL, write `analysis.md`, select one primary positioning brief, create a truthful tailored Markdown CV, render its PDF with `scripts/render_tanya_cv.py`, verify the output, and append the result to `tanya/job-opportunities/generation-log.csv`. Do not regenerate a URL already in the log unless the vacancy materially changed.
-10. Report only the best new matches. Apply the framework's hard gates and positive-fit test. For each, give score, salary evidence, location/work mode, why it fits, calm-work risks, decision (`Apply`, `Research first`, `Exceptional-case apply`, or `Decline`), recruiter questions, and links to any generated Markdown and PDF CV. If nothing clears the bar, say so plainly rather than weakening the criteria.
-11. Include source links and the search date. Creating a CV draft is authorised for qualifying roles; applying, uploading the CV, or contacting an employer or recruiter is never authorised without Tanya's explicit instruction.
+1. Read `tanya/search-profile.json`, `tanya/cv-data.json`, `tanya/job-feed/current-jobs.csv`, `tanya/job-opportunities/generation-log.csv`, `tanya/career-framework/application-ledger.csv`, `tanya/career-framework/current-search-direction.md`, `tanya/career-framework/positioning-briefs.md`, and `tanya/career-framework/tailored-cv-policy.md`.
+2. Pull new job alert emails from Gmail (`AGY_ACCOUNT=tt.korenev@gmail.com`, `label:job-alerts`, lookback since last refresh or `newer_than:2d`) and parse job cards with `scripts/parse_job_alerts.py`, ignoring non-job notifications (such as LinkedIn profile views).
+3. Deduplicate against `current-jobs.csv`, `generation-log.csv`, and `application-ledger.csv`. Pre-filter obviously incompatible locations before fetching full descriptions.
+4. Fetch full vacancy descriptions for promising candidates, score them with `scripts/job_feed.py`, and append genuinely new rows to `tanya/job-feed/current-jobs.csv` and `tanya/job-feed/scored-jobs.csv`.
+5. For qualifying roles (score >= 70.0 and no hard location/rate failure), create a short-slug dated folder under `tanya/job-opportunities/`, save `job-description.md` and `analysis.md`, generate a truthful 2-page tailored Markdown CV + PDF via `scripts/render_tanya_cv.py` (do NOT draft cover letters yet — cover letters are only drafted during Apply if requested by the form), verify PDF quality, and log to `tanya/job-opportunities/generation-log.csv`.
+6. Present the qualifying roles in a concise summary with clickable job links and tailored CV PDF links, followed by interactive multi-select checkboxes (`ask_question` with `is_multi_select: true`) so Tanya can tick the roles she wants to apply for with the `job-apply` skill.

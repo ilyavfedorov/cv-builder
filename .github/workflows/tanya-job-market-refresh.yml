@@ -7,9 +7,11 @@ on:
         description: Send the report email after a manual run
         type: boolean
         default: false
-  schedule:
-    - cron: "0 9 * * 1,4"
-      timezone: "Pacific/Auckland"
+  # Schedule disabled on 2026-12-13: Tanya's daily job search now runs locally
+  # from Gmail Job Alerts via the upgraded job-market-refresh skill.
+  # schedule:
+  #   - cron: "0 9 * * 1,4"
+  #     timezone: "Pacific/Auckland"
 
 permissions:
   contents: write

@@ -1,12 +1,34 @@
 {
   "candidate": "Tanya Poletaeva",
-  "marketDate": "2026-10-28",
+  "marketDate": "2026-12-13",
+  "gmailAlerts": {
+    "enabled": true,
+    "account": "tt.korenev@gmail.com",
+    "label": "job-alerts",
+    "labelDisplayName": "Job Alerts",
+    "lookbackDays": 2,
+    "sourcesOnly": true,
+    "ignoreSenders": [
+      "messages-noreply@linkedin.com",
+      "notifications-noreply@linkedin.com",
+      "invitations@linkedin.com"
+    ]
+  },
+  "availability": {
+    "currentRoleEndDate": "2026-12-15",
+    "availableFrom": "2027-03-01",
+    "noticePeriodFormDefault": "2 weeks",
+    "noticeSummary": "Form notice period default: 2 weeks (leaving Gentrack 15 Dec 2026); preferred start from March 2027"
+  },
   "hardFilters": {
-    "minimumSalaryNzd": 160000,
-    "preferredSalaryNzd": 180000,
+    "minimumSalaryNzd": 140000,
+    "preferredSalaryNzd": 160000,
     "maximumOfficeDays": 3,
     "allowedOfficeAreas": [
       "North Shore",
+      "Albany",
+      "Takapuna",
+      "Whangaparaoa",
       "Auckland CBD",
       "Auckland"
     ],
@@ -15,21 +37,98 @@
       "Australia"
     ],
     "employmentTypes": [
-      "permanent",
-      "contract"
+      "contract",
+      "temp",
+      "part-time",
+      "fixed-term",
+      "permanent"
+    ],
+    "preferredEmploymentTypes": [
+      "contract",
+      "temp",
+      "part-time"
+    ],
+    "partTimeDaysPerWeek": [
+      3,
+      4
     ],
     "salaryRangeContextNzd": [
-      160000,
+      140000,
       200000
     ]
   },
-  "weights": {
-    "skillsFit": 30,
-    "calmWorkFit": 30,
-    "compensationFit": 20,
-    "locationFit": 10,
-    "energyFit": 10
+  "roleTracks": {
+    "leadership": {
+      "label": "Team Lead / Engineering Manager",
+      "titleKeywords": [
+        "engineering manager",
+        "team lead",
+        "technical lead",
+        "tech lead",
+        "chapter lead",
+        "practice lead",
+        "delivery lead",
+        "delivery manager",
+        "head of engineering",
+        "development manager",
+        "software manager",
+        "principal engineer",
+        "staff engineer"
+      ],
+      "contractHourlyMinNzd": 120,
+      "contractHourlyPreferredNzd": 135,
+      "contractDailyMinNzd": 960,
+      "contractDailyPreferredNzd": 1080,
+      "permanentMinNzd": 160000,
+      "permanentPreferredNzd": 180000
+    },
+    "ic_engineering_data": {
+      "label": "C# / SQL / Data & Analytics",
+      "titleKeywords": [
+        "c#",
+        ".net",
+        "dotnet",
+        "sql",
+        "database",
+        "data analyst",
+        "data engineer",
+        "analytics",
+        "bi developer",
+        "business intelligence",
+        "reporting",
+        "integration",
+        "software engineer",
+        "software developer",
+        "backend"
+      ],
+      "contractHourlyMinNzd": 105,
+      "contractHourlyPreferredNzd": 120,
+      "contractDailyMinNzd": 840,
+      "contractDailyPreferredNzd": 960,
+      "permanentMinNzd": 140000,
+      "permanentPreferredNzd": 160000
+    }
   },
+  "weights": {
+    "skillsFit": 28,
+    "calmWorkFit": 28,
+    "compensationFit": 18,
+    "employmentTypeFit": 10,
+    "locationFit": 8,
+    "energyFit": 8
+  },
+  "employmentTypeScores": {
+    "contract_part_time": 10.0,
+    "part_time": 10.0,
+    "contract": 9.0,
+    "temp": 9.0,
+    "fixed_term": 7.0,
+    "permanent_flexible": 6.0,
+    "permanent": 5.0,
+    "unknown": 5.0
+  },
+  "cvGenerationThreshold": 70.0,
+  "coverLetterPolicy": "only_when_form_requests",
   "calmPositiveSignals": [
     "clear ownership",
     "mature platform",
@@ -41,6 +140,8 @@
     "focused",
     "well-defined",
     "4.5 day week",
+    "4 day week",
+    "part-time",
     "no on-call"
   ],
   "calmRiskSignals": [
@@ -63,105 +164,32 @@
     "startup"
   ],
   "targetRoleFamilies": [
+    "C# / .NET Developer",
     "SQL Developer / Database Developer",
-    "Data Integration Engineer",
-    "SQL-focused Data Engineer",
-    "Research Software Engineer with data/database focus",
-    "Healthcare or Research Data Platform Engineer",
-    "Technical Lead or small-team Engineering Lead for healthcare, health insurance or research systems"
+    "Data & Analytics (SQL-focused Data Analyst, Analytics Engineer, Data Integration, BI/Reporting)",
+    "Technical Team Lead / Tech Lead",
+    "Engineering Manager / Software Development Manager"
   ],
-  "excludeByDefault": [
-    "support leadership with escalation ownership",
-    "site reliability/on-call",
-    "presales-heavy architecture",
-    "programme management across many workstreams",
-    "early-stage startup generalist"
-  ],
-  "requiredJobBoards": [
-    {
-      "name": "SEEK New Zealand",
-      "domain": "nz.seek.com"
-    },
-    {
-      "name": "SEEK Australia",
-      "domain": "seek.com.au"
-    },
-    {
-      "name": "Trade Me Jobs",
-      "domain": "trademe.co.nz",
-      "section": "Jobs"
-    },
-    {
-      "name": "Blackbird Jobs",
-      "domain": "jobs.blackbird.vc",
-      "url": "https://jobs.blackbird.vc/"
-    },
-    {
-      "name": "Icehouse Ventures Jobs",
-      "domain": "jobs.icehouseventures.co.nz",
-      "url": "https://jobs.icehouseventures.co.nz/jobs"
-    },
-    {
-      "name": "GD1 Careers",
-      "domain": "careers.gd1.vc",
-      "url": "https://careers.gd1.vc/jobs"
-    }
-  ],
-  "searchUrls": [
-    "https://nz.seek.com/sql-developer-jobs/in-All-Auckland",
-    "https://nz.seek.com/data-engineer-jobs/in-All-Auckland",
-    "https://nz.seek.com/research-software-engineer-jobs",
-    "https://www.healthnz.govt.nz/careers",
-    "https://www.auckland.ac.nz/en/about-us/jobs.html",
-    "https://nz.seek.com/healthcare-data-jobs/in-All-Auckland",
-    "https://nz.seek.com/health-insurance-jobs/in-All-Auckland",
-    "https://nz.seek.com/neurodevelopmental-research-jobs"
+  "excludeByDefault": [],
+  "excludedEmployers": [
+    "Datacom"
   ],
   "careerFocus": {
-    "confirmedDate": "2026-10-28",
-    "primaryMission": "Cancer research, general healthcare, health insurance, and neurodivergence research or the data/software infrastructure supporting these areas",
-    "allowedMissionConnections": [
-      "direct cancer research",
-      "research-enabling oncology infrastructure",
+    "confirmedDate": "2026-12-13",
+    "missionEvidenceRequired": false,
+    "bonusSectors": [
+      "cancer research",
+      "medical research",
       "general healthcare",
+      "healthcare",
       "health insurance",
       "neurodivergence research",
+      "research-enabling oncology infrastructure",
       "research-enabling neurodivergence infrastructure"
     ],
-    "missionEvidenceRequired": true,
+    "missionBonusPoints": 5.0,
     "salaryExceptionForVerifiedCancerResearch": true,
     "cancerResearchMinimumSalaryNzd": null,
-    "salaryExceptionDecision": "Lower pay remains authorised for verified cancer-research roles only. General healthcare, health insurance and neurodivergence-research roles retain NZ$160,000 context until individually agreed otherwise.",
-    "bridgeRolePolicy": "General healthcare and health insurance are accepted primary targets alongside cancer and neurodivergence research. Other sectors remain separate leads.",
-    "futureRoleFamilies": [
-      "Data Scientist after assessed Python/statistics preparation"
-    ],
-    "skillsBoundary": "No Python/pandas; SQL historically strong but rusty; no established modern warehouse or oncology delivery expertise"
-  },
-  "priorityEmployerSources": [
-    {
-      "name": "University of Auckland cancer and neurodivergence research and data platforms",
-      "url": "https://www.auckland.ac.nz/en/about-us/jobs.html"
-    },
-    {
-      "name": "Cancer Trials NZ",
-      "url": "https://www.cancertrialsnz.ac.nz/research/"
-    },
-    {
-      "name": "Health NZ clinical, research and general healthcare data teams",
-      "url": "https://www.healthnz.govt.nz/careers"
-    },
-    {
-      "name": "Malaghan Institute",
-      "url": "https://www.malaghan.org.nz/our-people/work-with-us"
-    },
-    {
-      "name": "Garvan research data platforms",
-      "url": "https://www.garvan.org.au/research/platforms/data-science"
-    },
-    {
-      "name": "Peter MacCallum Cancer Centre",
-      "url": "https://www.petermac.org/careers/careers-at-peter-mac"
-    }
-  ]
+    "skillsBoundary": "No Python/pandas; SQL historically strong (T-SQL, stored procedures, window functions, CTEs, recursion) though rusty; C#/.NET experienced; no established modern cloud data-warehouse (Snowflake/dbt) or oncology delivery expertise"
+  }
 }

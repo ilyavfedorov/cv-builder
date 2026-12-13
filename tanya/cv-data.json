@@ -3,6 +3,7 @@
     "fullName": "Tanya Poletaeva",
     "phone": "0210490083",
     "email": "tt.korenev@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/in/tanya-poletaeva-636688180/",
     "location": "Auckland, New Zealand",
     "immigrationStatus": "New Zealand citizen",
     "pronouns": "She / Her",
@@ -11,17 +12,46 @@
     "legalNameConfirmedDate": "2026-11-08"
   },
   "careerPreferences": {
-    "salaryMinimumNzd": 160000,
+    "salaryMinimumNzd": 140000,
     "desiredMonthlyNetNzd": 10000,
+    "availableFrom": "2027-03-01",
+    "preferredEmploymentTypes": [
+      "contract",
+      "temp",
+      "part-time"
+    ],
     "employmentTypes": [
-      "permanent",
-      "contract"
+      "contract",
+      "temp",
+      "part-time",
+      "fixed-term",
+      "permanent"
+    ],
+    "partTimeDaysPerWeek": [
+      3,
+      4
     ],
     "roleTypes": [
-      "individual contributor",
-      "principal",
-      "management"
+      "C# / .NET developer",
+      "SQL developer",
+      "Data and Analytics",
+      "Technical Team Lead",
+      "Engineering Manager"
     ],
+    "rateTargetsNzd": {
+      "leadership": {
+        "contractHourlyMin": 120,
+        "contractHourlyPreferred": 135,
+        "permanentFteMin": 160000,
+        "permanentFtePreferred": 180000
+      },
+      "icEngineeringData": {
+        "contractHourlyMin": 105,
+        "contractHourlyPreferred": 120,
+        "permanentFteMin": 140000,
+        "permanentFtePreferred": 160000
+      }
+    },
     "officeDaysMaximum": 3,
     "officeLocations": [
       "North Shore",
@@ -47,36 +77,34 @@
       "complex SQL databases and queries"
     ],
     "healthAndResearchInterests": {
-      "confirmedDate": "2026-10-21",
+      "confirmedDate": "2026-12-13",
+      "policy": "Positive bonus sector rather than a hard filter",
       "interests": [
         "Working with data",
-        "Contributing to cancer research"
+        "Contributing to cancer research",
+        "General healthcare, health insurance and neurodivergence research"
       ],
       "context": "Tanya confirmed Bio-Rad is a healthcare company when requesting an EY CV. Existing record supports Bio-Rad-related blood/plasma analysis software work, not direct employment details, clinical expertise, NZ health-system experience or cancer-research experience.",
       "motivationConfirmed20261023": "Motivated by improving clinical experiences; wants to work in medical research / healthcare and serve people by actively improving their lives. Earlier Bio-Rad-related software experience is healthcare experience, not evidence of clinical practice or medical research."
     },
-    "researchDataDirectionConfirmed20261028": {
-      "source": "Tanya direct statements, 28 October 2026",
-      "primaryMission": "Cancer research through SQL, data engineering, research software/data systems or relevant technical leadership",
-      "dataScience": "Development path; no current proficiency established",
-      "salaryException": "Open to lower pay for the right cancer-research role; no numeric lower floor agreed",
-      "bridgeRoles": "Acceptance of non-cancer bridge roles not confirmed; keep separate"
-    },
-    "missionExpansionConfirmed20261028": {
-      "source": "Tanya direct career-preference instruction, 28 October 2026",
-      "acceptedSectors": [
-        "cancer research",
-        "general healthcare",
-        "health insurance",
-        "neurodivergence research and supporting data/software systems"
+    "broadenedSearchConfirmed20261213": {
+      "source": "Tanya direct instructions, 9-13 December 2026",
+      "context": "Accepted redundancy package from Gentrack (last day 15 December 2026). Taking a break and available from March 2027.",
+      "targetRoleFamilies": [
+        "C# / .NET Developer",
+        "SQL / Database Developer",
+        "Data and Analytics",
+        "Team Lead / Technical Lead / Engineering Manager"
       ],
-      "scope": "Mission interests, not claimed sector-specific experience or qualifications. Existing healthy-work and location requirements remain. No new numerical salary floor agreed."
+      "preferredWorkPattern": "Temp, contract, and part-time (3-4 days/week) preferred over full-time permanent.",
+      "sectorPolicy": "Broadened across industries; healthcare and research treated as a positive bonus rather than a hard gate.",
+      "exclusionsPolicy": "No hard exclusions; keep calm work as a high-priority scoring factor."
     }
   },
   "summary": [
     "People-centred engineering and delivery leader with 20 years across software development, enterprise product delivery, implementation and team leadership.",
     "Experienced leading engineers and translating complex customer and product needs into technical direction, practical delivery plans and reliable solutions across cloud ERP and trade and revenue management platforms.",
-    "Currently leads 6 engineers at Gentrack and previously managed support, implementation and development teams.",
+    "Most recently led 6 engineers at Gentrack and previously managed support, implementation and development teams.",
     "Owned customer delivery for a cloud ERP platform serving 75+ New Zealand and Australian clients.",
     "Known for empathetic people leadership, structured problem solving, clear engineering standards, stakeholder partnership and improving team capability through coaching and repeatable practices."
   ],
@@ -85,12 +113,12 @@
       "company": "Gentrack",
       "role": "Technical Team Lead",
       "from": "2025-07",
-      "to": "present",
+      "to": "2026-12",
       "location": "Auckland",
       "highlights": [
-        "Leads a team of 6 engineers, including people leadership, delegation, planning, delivery alignment and capability development.",
+        "Led a team of 6 engineers, including people leadership, delegation, planning, delivery alignment and capability development.",
         "Built a high-trust team culture with stronger knowledge sharing, smoother processes and spontaneous collaboration.",
-        "Partners with stakeholders on quarterly planning, backlog shaping and prioritisation.",
+        "Partnered with stakeholders on quarterly planning, backlog shaping and prioritisation.",
         "Led CI/CD modernisation from Jenkins to AWS-based pipelines, improving build and deployment readiness.",
         "Designed a practical capability-uplift programme for C# adoption across the team.",
         "Introduced AI-assisted documentation and analysis of legacy solutions.",
